@@ -1,0 +1,11 @@
+# сирі файли датасет
+*.dat
+
+# локальні дані neo4j
+neo4j_data/
+neo4j_logs/
+
+# python / os
+__pycache__/
+.DS_Store
+.env
